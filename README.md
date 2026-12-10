@@ -36,7 +36,7 @@ Results are written to `results/<timestamp>-scale/scale-resources.csv`.
 
 ## Reference results
 
-`results/20261110-202924-scale/scale-resources.csv` contains the reference run on a 2-node bare-metal cluster (bare-metal results should be representative -- kagent's Go runtime overhead is independent of the underlying infrastructure).
+`results/20261110-202924-scale/scale-resources.csv` contains the reference run on a 5-node bare-metal cluster (3 control-plane nodes tainted NoSchedule, 2 workers), so all 102 pods ran on the 2 workers. Results from other clusters should be similar but are not guaranteed.
 
 | Agent type | Mem/pod | CPU/pod |
 |------------|---------|---------|
